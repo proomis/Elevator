@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\primu\Develop\Elevator\build\CMakeFiles\d0de4ad319c37bf444632f2d766d37f3\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C817BA11-14C6-3EC9-947F-83BF5D8AFA61}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

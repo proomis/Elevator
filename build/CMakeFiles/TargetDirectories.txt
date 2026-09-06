@@ -1,0 +1,3 @@
+C:/Users/primu/Develop/Elevator/build/CMakeFiles/my_program.dir
+C:/Users/primu/Develop/Elevator/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/primu/Develop/Elevator/build/CMakeFiles/ZERO_CHECK.dir
